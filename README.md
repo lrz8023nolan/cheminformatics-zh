@@ -4,8 +4,7 @@
 
 **简体中文** | [English](./docs/en/)（精选版：原理段 + 第 14 章）
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/Docs-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-[![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](./LICENSE-CODE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![Language](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-red.svg)](#)
 [![RDKit](https://img.shields.io/badge/RDKit-2025.09.x-orange.svg)](https://www.rdkit.org/)
 
@@ -102,10 +101,9 @@ print(mol.GetNumAtoms())  # 3
 
 ## 许可
 
-- 文档内容（`*.md`、图表）：[CC BY-SA 4.0](./LICENSE)
-- 代码示例（`*.py`）：[MIT](./LICENSE-CODE)
+当前版本的原创文档与代码示例采用 **MIT + NO CLAUDE License（MITNC-1.0）**，见 [LICENSE](./LICENSE)。代码示例的说明见 [LICENSE-CODE](./LICENSE-CODE)。
 
-你可以自由复制、转载、改编，但需保留署名，且衍生作品需以相同方式共享。
+此次变更前，文档曾以 [CC BY-SA 4.0](./LICENSE-CC-BY-SA) 发布，代码示例曾以 MIT 发布。已经按原许可取得的副本仍可继续按原许可使用。
 
 ## 致谢
 
