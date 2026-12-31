@@ -54,9 +54,9 @@ Everything here reflects **RDKit 2025.09.x**. RDKit's API changes meaningfully b
 
 ## License
 
-Current versions of the original documentation and code samples are licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**. See [LICENSE](../../LICENSE).
+Current versions of the original documentation and code samples are licensed under the **MIT + No Capture License (MITNC-1.1)**. See [LICENSE](../../LICENSE).
 
-Documentation previously released under [CC BY-SA 4.0](../../LICENSE-CC-BY-SA) and code samples previously released under MIT remain usable under those earlier licenses.
+Documentation previously released under [CC BY-SA 4.0](../../LICENSE-CC-BY-SA), code samples previously released under MIT, and copies previously released under MITNC-1.0 remain usable under those earlier licenses.
 
 ---
 

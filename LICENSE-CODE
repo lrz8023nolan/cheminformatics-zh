@@ -1,14 +1,15 @@
-Code samples in this repository are licensed under the MIT + NO CLAUDE
-License (MITNC-1.0). See LICENSE for the full terms.
+Code samples in this repository are licensed under the MIT + No Capture
+License (MITNC-1.1). See LICENSE for the full terms.
 
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
 
 本仓库中的代码示例（Markdown 中的 Python 片段及其他可执行片段）与文档
-一并适用 MITNC-1.0，完整条款见 LICENSE。
+一并适用 MITNC-1.1，完整条款见 LICENSE。
 
 -------------------------------------------------------------------------------
 
-Prior MIT notice for code samples released before the MITNC-1.0 change.
+Prior MIT notice for code samples released before the MITNC change.
+Copies released under MITNC-1.0 remain under MITNC-1.0.
 Copies obtained under MIT remain usable under the MIT License below.
 
 MIT License
